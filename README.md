@@ -1,4 +1,6 @@
-# Hola, soy Noelia López Poyatos
+![Noelia López Poyatos: IA para la investigación criminal, sistemas y redes](cabecera.svg)
+
+# Hola, soy Noelia
 
 Criminóloga e investigadora doctoral en la Universidad de Granada, y estudiante de Administración de Sistemas Informáticos en Red (ASIR).
 

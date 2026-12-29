@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" role="img" aria-label="Noelia López Poyatos: criminología, inteligencia artificial y sistemas">
+  <style>
+    .t { font-family: 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #f3efe4 }
+    .luz { animation: ver 2.6s ease-in-out both }
+    .barra { animation: bajar 2.6s ease-in-out both }
+    .pista { stroke-dasharray: 1; animation: trazar 1s 2.2s ease-out both }
+    .nodo { animation: salir .4s 3s both }
+    @keyframes ver { from { transform: translateY(-250px) } to { transform: none } }
+    @keyframes bajar { from { transform: translateY(0); opacity: 1 } 90% { opacity: 1 } to { transform: translateY(250px); opacity: 0 } }
+    @keyframes trazar { from { stroke-dashoffset: 1 } to { stroke-dashoffset: 0 } }
+    @keyframes salir { from { opacity: 0 } to { opacity: 1 } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } .barra { opacity: 0 } }
+  </style>
+  <defs>
+    <clipPath id="escaner"><rect class="luz" y="10" width="300" height="255"/></clipPath>
+  </defs>
+  <rect width="1000" height="280" rx="14" fill="#14181f"/>
+
+  <!-- Crestas de la huella, que aparecen al pasar el escáner -->
+  <g clip-path="url(#escaner)" fill="none" stroke="#f3efe4" stroke-width="5" stroke-linecap="round">
+    <path d="M143 224Q141 182 141 122A9 10 0 0 1 159 122Q159 182 157 224"/>
+    <path d="M134 237Q130 182 130 122A20 22 0 0 1 170 122Q170 182 166 237" stroke-dasharray="46 8 400"/>
+    <path d="M125 254Q119 182 119 122A31 33 0 0 1 181 122Q181 182 175 254" stroke-dasharray="120 8 60 8 300"/>
+    <path d="M116 251Q108 182 108 122A42 45 0 0 1 192 122Q192 182 184 251" stroke-dasharray="60 8 170 8 300"/>
+    <path d="M108 248Q97 182 97 122A53 57 0 0 1 203 122Q203 182 192 248" stroke-dasharray="190 8 90 8 300"/>
+    <path d="M99 242Q86 182 86 122A64 69 0 0 1 214 122Q214 182 201 242" stroke-dasharray="100 8 210 8 300"/>
+    <path d="M90 236Q75 182 75 122A75 81 0 0 1 225 122" stroke-dasharray="40 8 230 8 300"/>
+    <path d="M81 227Q64 182 64 122A86 93 0 0 1 236 122" stroke-dasharray="150 8 120 8 400"/>
+    <path d="M72 217Q53 182 53 122A97 105 0 0 1 247 122" stroke-dasharray="80 8 260 8 400"/>
+  </g>
+  <rect class="barra" x="36" y="13" width="228" height="4" rx="2" fill="#f5c518"/>
+
+  <!-- Tres crestas que salen de la huella y se vuelven red -->
+  <g fill="none" stroke="#f5c518" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path class="pista" pathLength="1" d="M225 122V196L249 220H330"/>
+    <path class="pista" pathLength="1" d="M236 122V174L262 200H520L540 220H556"/>
+    <path class="pista" pathLength="1" d="M247 122V154L273 180H740L780 220H796"/>
+  </g>
+  <g class="nodo" fill="#14181f" stroke="#f5c518" stroke-width="4">
+    <circle cx="339" cy="220" r="8"/><circle cx="565" cy="220" r="8"/><circle cx="805" cy="220" r="8"/>
+  </g>
+
+  <text class="t" x="310" y="92" font-size="52" font-weight="700">Noelia López Poyatos</text>
+  <text class="t" x="312" y="138" font-size="25" opacity=".8">IA para la investigación criminal, sistemas y redes</text>
+  <g class="t" font-size="24" font-weight="600">
+    <text class="t" x="358" y="228">Criminología</text><text class="t" x="584" y="228">IA forense</text><text class="t" x="824" y="228">Sistemas</text>
+  </g>
+</svg>
