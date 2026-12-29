@@ -1,0 +1,22 @@
+# Hola, soy Noelia López Poyatos
+
+Criminóloga e investigadora doctoral en la Universidad de Granada, y estudiante de Administración de Sistemas Informáticos en Red (ASIR).
+
+Investigo cómo se aplica la inteligencia artificial a la investigación criminal, y me estoy formando en sistemas y redes para especializarme en ciberseguridad.
+
+## Proyectos
+
+- **[k3d-ansible](https://github.com/noelia1999lp-sudo/k3d-ansible)**: clúster de Kubernetes automatizado con Ansible, con pruebas de caída de nodos y medidas de seguridad.
+- **[Locard](https://github.com/noelia1999lp-sudo/locard)**: plataforma web para gestionar pericias judiciales, con perfiles de administrador, juzgado y perito.
+
+## Con qué trabajo
+
+- **Sistemas y contenedores:** Linux, Windows Server, Docker, Kubernetes
+- **Automatización:** Ansible, Terraform, Git
+- **Redes:** Cisco, MikroTik, OSPF, DHCP, DNS
+- **Monitorización:** Prometheus, Grafana
+- **Web y bases de datos:** PHP, MySQL
+
+## Ahora mismo
+
+Proyecto final de ASIR: una infraestructura con honeypot, SIEM (Wazuh) y Docker.
