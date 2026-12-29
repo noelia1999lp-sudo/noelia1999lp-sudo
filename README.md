@@ -6,7 +6,7 @@ Criminóloga e investigadora doctoral en la Universidad de Granada, y estudiante
 
 Investigo cómo se aplica la inteligencia artificial a la investigación criminal, y me estoy formando en sistemas y redes para especializarme en ciberseguridad.
 
-**Contacto:** [LinkedIn](https://www.linkedin.com/in/noelia-l%C3%B3pez-poyatos-a83a8a27a/)
+**Contacto:** [LinkedIn](https://www.linkedin.com/in/noelia-l%C3%B3pez-poyatos-a83a8a27a/) · [ORCID](https://orcid.org/0009-0007-5106-1734)
 
 ## Proyectos
 
